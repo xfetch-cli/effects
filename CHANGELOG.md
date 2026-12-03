@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 2026-12-03
 
 - Updated the workspace SDK to `xfetch-effect-api` 0.3.2; Rust effects answer
   admin `describe` requests automatically.
