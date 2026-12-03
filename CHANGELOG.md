@@ -1,10 +1,12 @@
 # Changelog
 
-## 2026-12-03
+## 2026-12-03 — SDK 0.3.2
 
 - Updated the workspace SDK to `xfetch-effect-api` 0.3.2; Rust effects answer
   admin `describe` requests automatically.
 - `wasm-python-pulse` 0.2.1 now answers admin `describe` requests.
+- Expanded `.gitignore` for Python/build residue and documented the
+  dev-branch PR workflow.
 
 ## 2026-11-06 — SDK 0.3.1 migration
 
