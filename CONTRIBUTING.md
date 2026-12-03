@@ -8,14 +8,21 @@
 
 <h2>Workflow</h2>
 
+<p>
+  <strong>All contributions must target the <code>dev</code> branch.</strong>
+  Fork the repository, check out <code>dev</code>, and open the pull request
+  against <code>xfetch-cli/effects:dev</code>. <code>main</code> is the release
+  branch; pull requests opened against <code>main</code> will not be merged.
+</p>
+
 <ol>
-  <li>Fork the repository and create a feature branch.</li>
+  <li>Fork the repository, clone your fork and check out the <code>dev</code> branch.</li>
   <li>Create a new effect crate under <code>effects/&lt;name&gt;/</code>.</li>
   <li>Add it to the workspace <code>members</code> in <a href="./Cargo.toml">Cargo.toml</a>.</li>
   <li>Run <code>cargo test --workspace</code> and <code>cargo build --workspace</code>.</li>
   <li>Document the effect in its own <code>README.md</code> (build, install, config, protocol) and add it to the table in <a href="./README.md">README.md</a>.</li>
   <li>Add a short entry to the effect's <code>CHANGELOG.md</code>.</li>
-  <li>Open a pull request with usage details and any required dependencies. PRs that do not compile or fail tests are rejected.</li>
+  <li>Push your branch to your fork and open a pull request to the upstream <code>dev</code> branch. Include usage details and any required dependencies. PRs that do not compile or fail tests are rejected.</li>
 </ol>
 
 <h2>Effect Rules</h2>
