@@ -13,7 +13,9 @@
 
 <!--Menu-->
 <div align="left">
-  <h2>Menu</h2>
+  <p><strong>Admin:</strong> Effects using <code>xfetch-effect-api</code> 0.3.2 answer admin <code>describe</code> requests automatically.</p>
+
+<h2>Menu</h2>
   <ul>
     <li><a href="#features">Features </a></li>
     <li><a href="#quick-install">Quick Install </a></li>

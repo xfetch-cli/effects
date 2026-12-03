@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "name": "wasm-python-pulse",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Python WebAssembly effect example built with componentize-py",
   "kind": "effect",
   "runtime": "component",

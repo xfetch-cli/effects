@@ -21,6 +21,8 @@ class WitWorld:
 
     def run(self, request: str) -> str:
         payload = json.loads(request)
+        if payload.get("operation") == "describe":
+            return _describe(payload)
         lines = payload.get("lines", [])
         args = payload.get("args") or {}
 
@@ -47,3 +49,16 @@ class WitWorld:
             )
 
         return json.dumps({"frames": frames})
+
+
+def _describe(payload):
+    admin = payload.get("admin") or {}
+    return json.dumps(
+        {
+            "name": admin.get("name", "xfetch-effect-wasm-python-pulse"),
+            "version": admin.get("version", ""),
+            "kind": payload.get("kind", "effect"),
+            "description": admin.get("description", "Line-by-line pulse reveal effect"),
+            "options": ["duration_ms", "fps"],
+        }
+    )

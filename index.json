@@ -36,7 +36,7 @@
     {
       "name": "wasm-python-pulse",
       "description": "Python WebAssembly effect example built with componentize-py",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "kind": "effect",
       "runtime": "wasm",
       "guest_runtime": "component",
