@@ -1,4 +1,14 @@
 /target
 /.cargo
-# Built wasm artifacts (installer output)
 dist/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
+*.log
