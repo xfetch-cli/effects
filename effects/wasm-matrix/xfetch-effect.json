@@ -13,5 +13,7 @@
     "memory_mb": 64,
     "output_kb": 2048,
     "host_call_kb": 64
-  }
+  },
+  "artifact_url": "https://github.com/xfetch-cli/effects/releases/download/wasm-wasm-matrix-v0.2.0/wasm-matrix.wasm",
+  "sha256": "eec473e4a935bfe0f950930db9bbb3f3f19b49c25cc3b2b789316a930d668679"
 }

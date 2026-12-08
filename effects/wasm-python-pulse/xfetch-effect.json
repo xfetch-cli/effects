@@ -13,5 +13,7 @@
     "memory_mb": 256,
     "output_kb": 2048,
     "host_call_kb": 256
-  }
+  },
+  "artifact_url": "https://github.com/xfetch-cli/effects/releases/download/wasm-wasm-python-pulse-v0.2.1/wasm-python-pulse.wasm",
+  "sha256": "1c9010672a09e1d698f461a259387f2a39b9d3c082f0ddfced47e5c1b2fc0bed"
 }
