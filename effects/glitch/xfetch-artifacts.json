@@ -16,7 +16,7 @@
     },
     "x86_64-pc-windows-msvc": {
       "url": "https://github.com/xfetch-cli/effects/releases/download/native-glitch-v0.2.0/glitch-x86_64-pc-windows-msvc",
-      "sha256": "331bbafd8fcb7ddac312b7ac0f05095dffb2fbde25e445cfaf427c50f47c0d13"
+      "sha256": "0101a8f785d4f9515b244031b48a3312489de82a3f5d75e69427640df81ad208"
     },
     "x86_64-unknown-linux-gnu": {
       "url": "https://github.com/xfetch-cli/effects/releases/download/native-glitch-v0.2.0/glitch-x86_64-unknown-linux-gnu",
