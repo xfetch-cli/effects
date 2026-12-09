@@ -4,7 +4,7 @@
   "artifacts": {
     "aarch64-apple-darwin": {
       "url": "https://github.com/xfetch-cli/effects/releases/download/native-glitch-v0.2.0/glitch-aarch64-apple-darwin",
-      "sha256": "9dc89ad51e7fe34cfe9a1ef19608d2a0be87afea16f7942ec1148c2836bb9ee8"
+      "sha256": "1b4c34073beecf0760436ef484426db6c28dfe577380db4c89a7eeb4bdd2f03f"
     },
     "aarch64-unknown-linux-gnu": {
       "url": "https://github.com/xfetch-cli/effects/releases/download/native-glitch-v0.2.0/glitch-aarch64-unknown-linux-gnu",
@@ -16,7 +16,7 @@
     },
     "x86_64-pc-windows-msvc": {
       "url": "https://github.com/xfetch-cli/effects/releases/download/native-glitch-v0.2.0/glitch-x86_64-pc-windows-msvc",
-      "sha256": "a5bd750be6667a3af0399df2094544e8cd940d223bd925fc8ef1dadddd2a6ac1"
+      "sha256": "331bbafd8fcb7ddac312b7ac0f05095dffb2fbde25e445cfaf427c50f47c0d13"
     },
     "x86_64-unknown-linux-gnu": {
       "url": "https://github.com/xfetch-cli/effects/releases/download/native-glitch-v0.2.0/glitch-x86_64-unknown-linux-gnu",
