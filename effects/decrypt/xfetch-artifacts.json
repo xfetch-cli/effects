@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "kind": "effect",
+  "artifacts": {
+    "aarch64-apple-darwin": {
+      "url": "https://github.com/xfetch-cli/effects/releases/download/native-decrypt-v0.2.0/decrypt-aarch64-apple-darwin",
+      "sha256": "1b0a32ffa22ff18294557bfd5841c3c35ee0817852ddd8e4b5df478efa475ea6"
+    },
+    "aarch64-unknown-linux-gnu": {
+      "url": "https://github.com/xfetch-cli/effects/releases/download/native-decrypt-v0.2.0/decrypt-aarch64-unknown-linux-gnu",
+      "sha256": "7818a2c715ef5e354e414f5eac0cd020795c4affc8e8af0a272af66e6999169b"
+    },
+    "x86_64-apple-darwin": {
+      "url": "https://github.com/xfetch-cli/effects/releases/download/native-decrypt-v0.2.0/decrypt-x86_64-apple-darwin",
+      "sha256": "a762aae6012b7f784f427214ca421d1147e1a053b09a5ef0096b96e661a6868d"
+    },
+    "x86_64-pc-windows-msvc": {
+      "url": "https://github.com/xfetch-cli/effects/releases/download/native-decrypt-v0.2.0/decrypt-x86_64-pc-windows-msvc",
+      "sha256": "3a49c39d67be4774fb56010f6e74519e1b92653d02df9758b204e982ddf80b4a"
+    },
+    "x86_64-unknown-linux-gnu": {
+      "url": "https://github.com/xfetch-cli/effects/releases/download/native-decrypt-v0.2.0/decrypt-x86_64-unknown-linux-gnu",
+      "sha256": "83c53026521b7553e128a030450e8f45c891ce04491bc8656679c6eaab4fcb52"
+    }
+  }
+}
