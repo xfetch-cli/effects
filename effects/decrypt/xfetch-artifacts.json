@@ -16,7 +16,7 @@
     },
     "x86_64-pc-windows-msvc": {
       "url": "https://github.com/xfetch-cli/effects/releases/download/native-decrypt-v0.2.0/decrypt-x86_64-pc-windows-msvc",
-      "sha256": "fb7d539f016b33b3f7258d5458d0115a5e9840d6f37d912b0f32a8cec9c06a61"
+      "sha256": "a36480e70244acc8ba4b9ed1db48e0e2d1b61a54aa03db3fc629a7da05327318"
     },
     "x86_64-unknown-linux-gnu": {
       "url": "https://github.com/xfetch-cli/effects/releases/download/native-decrypt-v0.2.0/decrypt-x86_64-unknown-linux-gnu",
